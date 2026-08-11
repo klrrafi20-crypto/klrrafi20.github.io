@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="@color/header">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AuRa x alert" android:textColor="@color/text_primary" android:textSize="29sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GOLD signal notification monitor" android:textColor="@color/text_secondary" android:textSize="14sp"/>
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:background="@color/card">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="4dp">
+            <Button android:id="@+id/tabDashboard" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dashboard"/>
+            <Button android:id="@+id/tabSignals" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Signals"/>
+            <Button android:id="@+id/tabAlarm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Alarm"/>
+            <Button android:id="@+id/tabSettings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Settings"/>
+            <Button android:id="@+id/tabTroubleshoot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Troubleshoot"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <LinearLayout android:id="@+id/dashboardSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView style="@style/SectionTitle" android:text="SYSTEM STATUS"/>
+                <TextView android:id="@+id/statusText" style="@style/CardText" android:layout_marginTop="8dp"/>
+                <Button android:id="@+id/accessButton" style="@style/MainButton" android:text="1. Enable notification access"/>
+                <Button android:id="@+id/whatsappNotifyButton" style="@style/MainButton" android:text="2. Keep WhatsApp notifications ON"/>
+                <Button android:id="@+id/refreshButton" style="@style/MainButton" android:text="Refresh listener"/>
+                <Button android:id="@+id/testButton" style="@style/MainButton" android:text="Test alarm now"/>
+                <TextView style="@style/SectionTitle" android:layout_marginTop="22dp" android:text="WATCHING"/>
+                <TextView style="@style/CardText" android:layout_marginTop="8dp" android:text="GOLD SCALPER\nBLUE CANDLE FX\n\nDetects GOLD/XAUUSD BUY or SELL with an entry price or range. TP/SL text is saved whenever WhatsApp exposes it in the notification."/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/signalsSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView style="@style/SectionTitle" android:layout_width="0dp" android:layout_weight="1" android:text="SIGNALS — LAST 48 HOURS"/>
+                    <Button android:id="@+id/clearButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear"/>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/logContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/alarmSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/SectionTitle" android:text="ALARM"/>
+                <TextView android:id="@+id/ringtoneText" style="@style/CardText" android:layout_marginTop="8dp"/>
+                <Button android:id="@+id/ringtoneButton" style="@style/MainButton" android:text="Choose phone ringtone / alarm"/>
+                <TextView style="@style/CardText" android:layout_marginTop="10dp" android:text="Alarm duration"/>
+                <Spinner android:id="@+id/durationSpinner" android:layout_width="match_parent" android:layout_height="56dp" android:background="@color/card"/>
+                <Button android:id="@+id/stopButton" style="@style/MainButton" android:text="STOP ALARM"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/settingsSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/SectionTitle" android:text="SETTINGS"/>
+                <Button android:id="@+id/permissionButton" style="@style/MainButton" android:text="Allow AuRa alert notifications"/>
+                <Button android:id="@+id/batteryButton" style="@style/MainButton" android:text="Battery / app settings"/>
+                <Button android:id="@+id/openGoldButton" style="@style/MainButton" android:text="Open GOLD SCALPER"/>
+                <Button android:id="@+id/openBlueButton" style="@style/MainButton" android:text="Open BLUE CANDLE FX"/>
+                <TextView style="@style/CardText" android:layout_marginTop="14dp" android:text="Privacy: AuRa x alert does not need Internet access. Matching and 48-hour history stay on this phone."/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/troubleshootSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/SectionTitle" android:text="TROUBLESHOOT"/>
+                <TextView android:id="@+id/troubleshootText" style="@style/CardText" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
