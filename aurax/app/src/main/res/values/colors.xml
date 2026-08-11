@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#08111F</color>
+    <color name="header">#0D1728</color>
+    <color name="card">#142238</color>
+    <color name="text_primary">#F5F8FF</color>
+    <color name="text_secondary">#A7B5CB</color>
+    <color name="accent">#62E6B1</color>
+    <color name="danger">#FF7085</color>
+</resources>
